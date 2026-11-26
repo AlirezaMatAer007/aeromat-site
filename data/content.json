@@ -1,0 +1,93 @@
+{
+  "linkedin": "https://www.linkedin.com/",
+  "areas": [
+    {
+      "title": {
+        "fa": "آلیاژهای هوافضایی و سوپرآلیاژها",
+        "en": "Aerospace alloys and superalloys"
+      },
+      "text": {
+        "fa": "تیتانیوم، آلومینیوم هوایی و سوپرآلیاژهای پایه نیکل؛ ریزساختار، خواص و کاربرد در موتور و بدنه.",
+        "en": "Titanium, aerospace aluminium and nickel-based superalloys: microstructure, properties and use in engines and airframes."
+      }
+    },
+    {
+      "title": {
+        "fa": "بازرسی غیرمخرب (NDT)",
+        "en": "Non-destructive testing (NDT)"
+      },
+      "text": {
+        "fa": "روش‌های التراسونیک، جریان گردابی، مایع نافذ و رادیوگرافی برای ارزیابی سلامت قطعات حساس.",
+        "en": "Ultrasonic, eddy current, penetrant and radiographic methods for assessing critical components."
+      }
+    },
+    {
+      "title": {
+        "fa": "تحلیل سوانح هوایی از دید متالورژی",
+        "en": "Aviation accident analysis, metallurgy view"
+      },
+      "text": {
+        "fa": "بررسی شکست‌نگاری، خستگی و خوردگی در پرونده‌های واقعی خرابی قطعات.",
+        "en": "Fractography, fatigue and corrosion in real component-failure case files."
+      }
+    },
+    {
+      "title": {
+        "fa": "ساخت پیشرفته",
+        "en": "Advanced manufacturing"
+      },
+      "text": {
+        "fa": "ساخت افزایشی فلزات، متالورژی پودر و فرایندهای ریخته‌گری دقیق برای قطعات هوافضایی.",
+        "en": "Metal additive manufacturing, powder metallurgy and investment casting for aerospace parts."
+      }
+    },
+    {
+      "title": {
+        "fa": "بازدیدهای صنعتی",
+        "en": "Industrial visits"
+      },
+      "text": {
+        "fa": "بازدید از مراکز تعمیر، ساخت و آزمون برای آشنایی مستقیم با صنعت.",
+        "en": "Visits to repair, manufacturing and testing facilities for first-hand industry exposure."
+      }
+    }
+  ],
+  "insights": [
+    {
+      "title": {
+        "fa": "خزش در پره‌های توربین: چرا ریزساختار مهم است",
+        "en": "Creep in turbine blades: why microstructure matters"
+      },
+      "summary": {
+        "fa": "نمونه: مروری بر نقش رسوبات گاما-پریم در مقاومت به خزش سوپرآلیاژها.",
+        "en": "Sample: a review of how gamma-prime precipitates give superalloys their creep resistance."
+      },
+      "author": {
+        "fa": "تیم علمی آیرومت",
+        "en": "AeroMat editorial team"
+      },
+      "date": {
+        "fa": "آذر ۱۴۰۵",
+        "en": "Nov 2026"
+      }
+    },
+    {
+      "title": {
+        "fa": "کیس‌استادی: شکست خستگی در قطعات فرود",
+        "en": "Case study: fatigue failure in landing gear parts"
+      },
+      "summary": {
+        "fa": "نمونه: چگونه علائم ساحلی روی سطح شکست محل شروع ترک را نشان می‌دهند.",
+        "en": "Sample: how beach marks on a fracture surface reveal where a crack began."
+      },
+      "author": {
+        "fa": "عضو نمونه",
+        "en": "Sample member"
+      },
+      "date": {
+        "fa": "آذر ۱۴۰۵",
+        "en": "Nov 2026"
+      }
+    }
+  ]
+}
