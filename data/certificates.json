@@ -1,0 +1,17 @@
+[
+  {
+    "code": "AMT25-001",
+    "name": {
+      "fa": "نام نمونه",
+      "en": "Sample Name"
+    },
+    "event": {
+      "fa": "AeroMat Talk 2.5: بازرسی فنی (NDT) و بازسازی قطعات توربین",
+      "en": "AeroMat Talk 2.5: NDT and Turbine Component Repair"
+    },
+    "date": {
+      "fa": "۱۲ آذر ۱۴۰۵",
+      "en": "3 Dec 2026"
+    }
+  }
+]
